@@ -16,6 +16,8 @@ class ListviewPage extends StatelessWidget {
             borderRadius: BorderRadius.circular(20),
           ),
           child: ListView.builder(
+            scrollDirection: Axis.vertical,
+
             itemCount: 50,
             padding: EdgeInsets.all(10),
 

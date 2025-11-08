@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_course/2/3/layoutBasic.dart';
 import 'package:flutter_course/2/CounterBox.dart';
 import 'package:flutter_course/2/StaticGreeting.dart';
 
@@ -12,18 +13,6 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     print("main build Called");
-    return MaterialApp(
-      home: Scaffold(
-        body: Center(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Staticgreeting(name: 'Umar'),
-              Counterbox(),
-            ],
-          ),
-        ),
-      ),
-    );
+    return MaterialApp(debugShowCheckedModeBanner: false, home: Layoutbasic());
   }
 }

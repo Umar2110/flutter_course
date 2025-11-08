@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_course/2/3/layoutBasic.dart';
-import 'package:flutter_course/2/CounterBox.dart';
-import 'package:flutter_course/2/StaticGreeting.dart';
 
 void main() {
   runApp(MyApp());

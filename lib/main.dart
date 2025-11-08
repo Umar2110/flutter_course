@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_course/7/detailspage.dart';
-
-import 'package:flutter_course/7/homepag.dart';
+import 'package:flutter_course/8/list.dart';
 
 void main() {
   runApp(MyApp());
@@ -16,10 +14,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
 
-      routes: {
-        '/': (context) => Homepag(),
-        '/details': (context) => Detailspage(),
-      },
+      routes: {'/': (context) => List()},
     );
   }
 }

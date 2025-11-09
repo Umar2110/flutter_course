@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_course/8/list.dart';
+
+import 'package:flutter_course/9/MQresponsive.dart';
 
 void main() {
   runApp(MyApp());
@@ -14,7 +15,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
 
-      routes: {'/': (context) => List()},
+      routes: {'/': (context) => Mqresponsive()},
     );
   }
 }

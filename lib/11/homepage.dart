@@ -75,6 +75,9 @@ Widget Infocard(
   double screewidth = MediaQuery.of(context).size.width;
 
   return InkWell(
+    onLongPress: () {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(name)));
+    },
     onDoubleTap: () {
       ScaffoldMessenger.of(
         context,

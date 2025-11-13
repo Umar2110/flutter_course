@@ -1,9 +1,17 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_course/10/home_page.dart';
+import 'package:flutter_course/10/theme_provider.dart';
 
-import 'package:flutter_course/9/MQresponsive.dart';
+import 'package:provider/provider.dart';
+import '10/themes.dart';
 
 void main() {
-  runApp(MyApp());
+  runApp(
+    ChangeNotifierProvider(
+      create: (_) => ThemeProvider(),
+      child: const MyApp(),
+    ),
+  );
 }
 
 class MyApp extends StatelessWidget {
@@ -11,11 +19,12 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    print("main build Called");
+    final themeController = Provider.of<ThemeProvider>(context);
     return MaterialApp(
-      debugShowCheckedModeBanner: false,
+      home: HomePage(),
 
-      routes: {'/': (context) => Mqresponsive()},
+      debugShowCheckedModeBanner: false,
+      theme: themeController.isDark ? LightTheme.theme : DarkTheme.theme,
     );
   }
 }

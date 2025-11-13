@@ -11,7 +11,6 @@ class _CounterboxState extends State<Counterbox> {
   int counter = 0;
   @override
   Widget build(BuildContext context) {
-    print("Counter box build called");
     return Column(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_course/10/theme_provider.dart';
-import 'package:flutter_course/10/themes.dart';
+
+import 'package:flutter_course/11/homepage.dart';
 
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:provider/provider.dart';
@@ -65,54 +66,54 @@ class _HomePageState extends State<HomePage> {
   }
 }
 
-Widget Infocard(
-  BuildContext context,
-  icon,
-  Color color,
-  String name,
-  String slogan,
-) {
-  double screewidth = MediaQuery.of(context).size.width;
+// Widget Infocard(
+//   BuildContext context,
+//   icon,
+//   Color color,
+//   String name,
+//   String slogan,
+// ) {
+//   double screewidth = MediaQuery.of(context).size.width;
 
-  return Container(
-    margin: EdgeInsets.only(bottom: 5, top: 5),
-    height: 70,
-    width: screewidth * 0.9,
-    decoration: BoxDecoration(
-      color: DarkTheme.theme.primaryColor,
-      borderRadius: BorderRadius.circular(50),
-    ),
-    child: Expanded(
-      child: ElevatedButton(
-        onPressed: () {},
-        child: Row(
-          mainAxisAlignment: MainAxisAlignment.spaceBetween,
-          children: [
-            Padding(
-              padding: const EdgeInsets.all(10.0),
-              child: Icon(icon, color: color, size: 40),
-            ),
+//   return Container(
+//     margin: EdgeInsets.only(bottom: 5, top: 5),
+//     height: 70,
+//     width: screewidth * 0.9,
+//     decoration: BoxDecoration(
+//       color: DarkTheme.theme.primaryColor,
+//       borderRadius: BorderRadius.circular(50),
+//     ),
+//     child: Expanded(
+//       child: ElevatedButton(
+//         onPressed: () {},
+//         child: Row(
+//           mainAxisAlignment: MainAxisAlignment.spaceBetween,
+//           children: [
+//             Padding(
+//               padding: const EdgeInsets.all(10.0),
+//               child: Icon(icon, color: color, size: 40),
+//             ),
 
-            Column(
-              children: [
-                Padding(
-                  padding: EdgeInsetsGeometry.only(top: 10, bottom: 0),
-                  child: Text(name, style: TextStyle(fontSize: 25)),
-                ),
-                Padding(
-                  padding: const EdgeInsets.only(bottom: 0, top: 0),
-                  child: Text(slogan, style: TextStyle(fontSize: 15)),
-                ),
-              ],
-            ),
+//             Column(
+//               children: [
+//                 Padding(
+//                   padding: EdgeInsetsGeometry.only(top: 10, bottom: 0),
+//                   child: Text(name, style: TextStyle(fontSize: 25)),
+//                 ),
+//                 Padding(
+//                   padding: const EdgeInsets.only(bottom: 0, top: 0),
+//                   child: Text(slogan, style: TextStyle(fontSize: 15)),
+//                 ),
+//               ],
+//             ),
 
-            Padding(
-              padding: const EdgeInsets.only(left: 40),
-              child: Icon(Icons.info),
-            ),
-          ],
-        ),
-      ),
-    ),
-  );
-}
+//             Padding(
+//               padding: const EdgeInsets.only(left: 40),
+//               child: Icon(Icons.info),
+//             ),
+//           ],
+//         ),
+//       ),
+//     ),
+//   );
+// }

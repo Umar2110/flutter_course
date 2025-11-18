@@ -15,6 +15,12 @@ class HomePage extends StatefulWidget {
 
 class _HomePageState extends State<HomePage> {
   @override
+  void initState() {
+    super.initState();
+    print("HOme page started");
+  }
+
+  @override
   Widget build(BuildContext context) {
     final themeController = Provider.of<ThemeProvider>(context);
 

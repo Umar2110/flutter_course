@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_course/14/shared_preference.dart';
 
 class ThemeProvider extends ChangeNotifier {
   // private field to track theme state
@@ -17,6 +18,13 @@ class ThemeProvider extends ChangeNotifier {
 
     notifyListeners(); // tells app to rebuild
   }
+
+  void upgrad() {
+    upgradation().upgradvalue();
+    notifyListeners();
+  }
+
+  int get value => upgradation.value;
 
   // optional: directly set theme (for switch button)
 }

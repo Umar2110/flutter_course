@@ -2,16 +2,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-/// Two theme classes in one file:
-/// - LightTheme.theme -> ThemeData for light mode
-/// - DarkTheme.theme  -> ThemeData for dark mode
-///
-/// Use in MaterialApp:
-///   theme: LightTheme.theme,
-///   darkTheme: DarkTheme.theme,
-///   themeMode: isDark ? ThemeMode.dark : ThemeMode.light
-///
-
 class LightTheme {
   static final ThemeData theme = ThemeData(
     brightness: Brightness.light,

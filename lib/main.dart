@@ -1,15 +1,22 @@
 import 'package:flutter/material.dart';
 
-import 'package:flutter_course/10/theme_provider.dart';
+import 'package:flutter_course/14test/controller_preference.dart';
+import 'package:flutter_course/14test/data.dart';
 
-import 'package:flutter_course/14/14homepage.dart';
+import 'package:flutter_course/14test/page.dart';
+import 'package:flutter_course/14test/theme.dart';
 
 import 'package:provider/provider.dart';
-import '10/themes.dart';
 
 void main() {
   runApp(
-    ChangeNotifierProvider(create: (_) => ThemeProvider(), child: MyApp()),
+    MultiProvider(
+      providers: [
+        ChangeNotifierProvider(create: (_) => Info()),
+        ChangeNotifierProvider(create: (_) => ControllerPreference()),
+      ],
+      child: MyApp(),
+    ),
   );
 }
 
@@ -18,12 +25,12 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final themeController = Provider.of<ThemeProvider>(context);
+    final themeController = Provider.of<ControllerPreference>(context);
     return MaterialApp(
-      home: homepage14(),
+      home: Test(),
 
       debugShowCheckedModeBanner: false,
-      theme: themeController.isDark ? LightTheme.theme : DarkTheme.theme,
+      theme: themeController.isdarrk ? DarkTheme.theme : LightTheme.theme,
     );
   }
 }

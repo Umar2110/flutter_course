@@ -51,11 +51,11 @@ class LightTheme {
     ),
     textTheme: TextTheme(
       titleLarge: GoogleFonts.poppins(
-        color: Colors.black87,
+        color: Colors.white,
         fontSize: 20,
         fontWeight: FontWeight.w600,
       ),
-      bodyLarge: GoogleFonts.poppins(color: Colors.black87, fontSize: 16),
+      bodyLarge: GoogleFonts.poppins(color: Colors.black, fontSize: 30),
       bodyMedium: GoogleFonts.poppins(color: Colors.black54, fontSize: 14),
     ),
   );
@@ -108,11 +108,12 @@ class DarkTheme {
     ),
     textTheme: TextTheme(
       titleLarge: GoogleFonts.squadaOne(
-        fontSize: 20,
+        fontSize: 24,
         fontWeight: FontWeight.w600,
+        color: Colors.white,
       ),
 
-      bodyLarge: GoogleFonts.squadaOne(color: Colors.white70, fontSize: 16),
+      bodyLarge: GoogleFonts.squadaOne(color: Colors.white70, fontSize: 30),
       bodyMedium: GoogleFonts.squadaOne(color: Colors.white60, fontSize: 14),
     ),
   );

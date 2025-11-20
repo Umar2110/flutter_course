@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 class ControllerPreference extends ChangeNotifier {
-  bool _isdark = true;
+  bool _isdark = false;
 
   bool get isdarrk => _isdark;
 

@@ -1,19 +1,16 @@
 import 'package:flutter/material.dart';
-
 import 'package:flutter_course/14test/controller_preference.dart';
-import 'package:flutter_course/14test/data.dart';
-
-import 'package:flutter_course/14test/page.dart';
 import 'package:flutter_course/14test/theme.dart';
-
+import 'package:flutter_course/15/counter_provider.dart';
+import 'package:flutter_course/15/screen_A.dart';
 import 'package:provider/provider.dart';
 
 void main() {
   runApp(
     MultiProvider(
       providers: [
-        ChangeNotifierProvider(create: (_) => Info()),
         ChangeNotifierProvider(create: (_) => ControllerPreference()),
+        ChangeNotifierProvider(create: (_) => CounterProvider()),
       ],
       child: MyApp(),
     ),
@@ -25,12 +22,11 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final themeController = Provider.of<ControllerPreference>(context);
+    final themecontroller = context.watch<ControllerPreference>();
     return MaterialApp(
-      home: Test(),
-
       debugShowCheckedModeBanner: false,
-      theme: themeController.isdarrk ? DarkTheme.theme : LightTheme.theme,
+      theme: themecontroller.isdarrk ? DarkTheme.theme : LightTheme.theme,
+      home: ScreenA(),
     );
   }
 }

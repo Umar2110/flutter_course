@@ -3,7 +3,6 @@ import 'package:flutter_course/14test/controller_preference.dart';
 import 'package:flutter_course/14test/theme.dart';
 import 'package:flutter_course/15/counter_provider.dart';
 import 'package:provider/provider.dart';
-import 'screen_A.dart';
 
 class ScreenB extends StatelessWidget {
   const ScreenB({super.key});
@@ -43,7 +42,7 @@ class ScreenB extends StatelessWidget {
             SizedBox(height: 40),
             ElevatedButton(
               onPressed: () => data.deacreament(),
-              child: Icon(Icons.remove),
+              child: Hero(tag: "change", child: Icon(Icons.remove)),
             ),
 
             ElevatedButton(
@@ -65,10 +64,7 @@ class ScreenB extends StatelessWidget {
 
       floatingActionButton: FloatingActionButton(
         onPressed: () {
-          Navigator.push(
-            context,
-            MaterialPageRoute(builder: (context) => ScreenA()),
-          );
+          Navigator.pop(context);
         },
         child: Icon(Icons.arrow_back),
       ),

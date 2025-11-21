@@ -53,7 +53,7 @@ class _ScreenAState extends State<ScreenA> {
               onPressed: () {
                 data.increament();
               },
-              child: Icon(Icons.add),
+              child: Hero(tag: "change", child: Icon(Icons.add)),
             ),
 
             AnimatedContainer(
@@ -68,10 +68,12 @@ class _ScreenAState extends State<ScreenA> {
 
       floatingActionButton: FloatingActionButton(
         onPressed: () {
-          Navigator.push(
-            context,
-            MaterialPageRoute(builder: (context) => ScreenB()),
-          );
+          Future.delayed(Duration(seconds: 0), () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(builder: (context) => ScreenB()),
+            );
+          });
         },
         child: Icon(Icons.arrow_forward),
       ),

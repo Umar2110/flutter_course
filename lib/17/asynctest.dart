@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_course/14test/controller_preference.dart';
+import 'package:flutter_course/17/waitanddo.dart';
 import 'package:provider/provider.dart';
 
 class AsyncDemo extends StatefulWidget {
@@ -63,6 +64,11 @@ class _AsyncDemoState extends State<AsyncDemo> {
               onPressed: () {
                 setState(() {
                   user = loadusers();
+                  Future.delayed(Duration(seconds: 2));
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (context) => Waitanddo()),
+                  );
                 });
               },
               child: Text("Press Me"),

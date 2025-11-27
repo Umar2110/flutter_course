@@ -41,11 +41,11 @@ class LightTheme {
       ),
     ),
     inputDecorationTheme: InputDecorationTheme(
-      filled: true,
+      filled: false,
       fillColor: Colors.grey.shade100,
       contentPadding: const EdgeInsets.symmetric(horizontal: 12, vertical: 14),
       border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(8),
+        borderRadius: BorderRadius.circular(11),
         borderSide: BorderSide.none,
       ),
     ),
@@ -55,7 +55,7 @@ class LightTheme {
         fontSize: 20,
         fontWeight: FontWeight.w600,
       ),
-      bodyLarge: GoogleFonts.poppins(color: Colors.black, fontSize: 30),
+      bodyLarge: GoogleFonts.kadwa(color: Colors.black, fontSize: 20),
       bodyMedium: GoogleFonts.poppins(color: Colors.black54, fontSize: 14),
     ),
   );
@@ -107,14 +107,14 @@ class DarkTheme {
       ),
     ),
     textTheme: TextTheme(
-      titleLarge: GoogleFonts.squadaOne(
+      titleLarge: GoogleFonts.kadwa(
         fontSize: 24,
         fontWeight: FontWeight.w600,
         color: Colors.white,
       ),
 
-      bodyLarge: GoogleFonts.squadaOne(color: Colors.white70, fontSize: 30),
-      bodyMedium: GoogleFonts.squadaOne(color: Colors.white60, fontSize: 14),
+      bodyLarge: GoogleFonts.poppins(color: Colors.white70, fontSize: 30),
+      bodyMedium: GoogleFonts.poppins(color: Colors.white60, fontSize: 14),
     ),
   );
 }
